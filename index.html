@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills Infinity - We stand with your dream goals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .montserrat {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1a3a8f 0%, #0a225e 100%);
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(26, 58, 143, 0.9), rgba(10, 34, 94, 0.9)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3') no-repeat center center/cover;
+        }
+        .service-icon {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover .service-icon {
+            transform: rotateY(180deg);
+            background-color: #ff6b00;
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #ff6b00;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        .ceo-photo {
+            box-shadow: 0 0 0 3px #1a3a8f, 0 0 0 6px #ff6b00;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <img src="logo image.png" alt="Skills Infinity Logo" class="w-10 h-10 mr-3">
+                    <h1 class="montserrat text-2xl font-bold">SKILLS INFINITY</h1>
+                </div>
+                
+                <button class="md:hidden text-2xl focus:outline-none mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav class="hidden md:block">
+                    <ul class="flex space-x-8">
+                        <li><a href="#home" class="nav-link text-white font-medium hover:text-orange-300 transition">Home</a></li>
+                        <li><a href="#services" class="nav-link text-white font-medium hover:text-orange-300 transition">Services</a></li>
+                        <li><a href="#about" class="nav-link text-white font-medium hover:text-orange-300 transition">About</a></li>
+                        <li><a href="#contact" class="nav-link text-white font-medium hover:text-orange-300 transition">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden mt-4 mobile-menu">
+                <ul class="flex flex-col space-y-3">
+                    <li><a href="#home" class="block py-2 text-white font-medium hover:bg-blue-800 px-3 rounded transition">Home</a></li>
+                    <li><a href="#services" class="block py-2 text-white font-medium hover:bg-blue-800 px-3 rounded transition">Services</a></li>
+                    <li><a href="#about" class="block py-2 text-white font-medium hover:bg-blue-800 px-3 rounded transition">About</a></li>
+                    <li><a href="#contact" class="block py-2 text-white font-medium hover:bg-blue-800 px-3 rounded transition">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="montserrat text-3xl md:text-4xl lg:text-5xl font-bold mb-6">We stand with your dream goals</h2>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto mb-10 opacity-90">
+                Empowering students and job seekers with quality training programs to achieve their career aspirations in government sectors and corporate placements.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full transition-all transform hover:-translate-y-1 shadow-lg hover:shadow-xl">
+                    Contact Us Today
+                </a>
+                <a href="#services" class="bg-transparent border-2 border-white hover:bg-white hover:text-blue-900 text-white font-bold py-3 px-8 rounded-full transition-all transform hover:-translate-y-1">
+                    Explore Our Programs
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="montserrat text-3xl md:text-4xl font-bold text-blue-900 mb-4 relative inline-block">
+                    Our Training Programs
+                    <span class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-20 h-1"></span>
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Comprehensive training programs designed to help you succeed in competitive exams and job placements
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="service-icon bg-blue-900 text-white text-4xl h-20 flex items-center justify-center">
+                        <i class="fas fa-train"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-900 mb-3">Railway Exam Training</h3>
+                        <p class="text-gray-600">
+                            Comprehensive preparation for all railway recruitment exams with expert faculty and study materials.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="service-icon bg-blue-900 text-white text-4xl h-20 flex items-center justify-center">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-900 mb-3">SSC Exam Training</h3>
+                        <p class="text-gray-600">
+                            Specialized coaching for Staff Selection Commission exams with regular mock tests and performance analysis.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="service-icon bg-blue-900 text-white text-4xl h-20 flex items-center justify-center">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-900 mb-3">TNPSC Exam Training</h3>
+                        <p class="text-gray-600">
+                            Targeted preparation for Tamil Nadu Public Service Commission exams with state-specific syllabus coverage.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="service-card bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="service-icon bg-blue-900 text-white text-4xl h-20 flex items-center justify-center">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-900 mb-3">Police Exam Training</h3>
+                        <p class="text-gray-600">
+                            Specialized training for police recruitment exams including physical training and written test preparation.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="service-card bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="service-icon bg-blue-900 text-white text-4xl h-20 flex items-center justify-center">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-900 mb-3">Placement Training</h3>
+                        <p class="text-gray-600">
+                            Corporate placement training with resume building, interview preparation, and soft skills development.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 6 (Additional if needed) -->
+                <div class="service-card bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="service-icon bg-blue-900 text-white text-4xl h-20 flex items-center justify-center">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-900 mb-3">Personalized Coaching</h3>
+                        <p class="text-gray-600">
+                            One-on-one mentoring and customized study plans tailored to individual learning needs and pace.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="montserrat text-3xl md:text-4xl font-bold text-blue-900 mb-4 relative inline-block">
+                    About Skills Infinity
+                    <span class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-20 h-1 bg-orange-500"></span>
+                </h2>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <h2 class="montserrat text-2xl md:text-3xl font-bold text-blue-900 mb-6">Your Pathway to Success</h2>
+                    <p class="text-gray-700 mb-4">
+                        Skills Infinity is a premier coaching institute dedicated to helping students achieve their career goals in government sectors and corporate placements. With a focus on excellence and personalized attention, we provide comprehensive training programs that empower our students to succeed in competitive exams and job interviews.
+                    </p>
+                    <p class="text-gray-700 mb-8">
+                        Our experienced faculty, comprehensive study materials, and regular assessment methods ensure that our students are well-prepared to face any challenge in their career journey.
+                    </p>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg flex items-start">
+                        <div class="ceo-photo w-20 h-20 rounded-full bg-blue-100 text-blue-900 flex items-center justify-center text-3xl mr-6">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-blue-900">Mr. G. SURESH, ME, MBA</h3>
+                            <p class="text-orange-500 font-medium mb-1">CEO & Founder</p>
+                            <p class="text-gray-600 text-sm">10+ years of experience in training and education</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-bold text-blue-900 mb-6">Why Choose Us?</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 text-blue-900 p-3 rounded-full mr-4">
+                                    <i class="fas fa-check-circle text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Expert Faculty</h4>
+                                    <p class="text-gray-600">Our instructors are subject matter experts with years of teaching experience.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 text-blue-900 p-3 rounded-full mr-4">
+                                    <i class="fas fa-check-circle text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Proven Results</h4>
+                                    <p class="text-gray-600">Consistent track record of successful placements and exam results.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 text-blue-900 p-3 rounded-full mr-4">
+                                    <i class="fas fa-check-circle text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Comprehensive Materials</h4>
+                                    <p class="text-gray-600">Up-to-date study materials covering all aspects of the syllabus.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 text-blue-900 p-3 rounded-full mr-4">
+                                    <i class="fas fa-check-circle text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Personalized Attention</h4>
+                                    <p class="text-gray-600">Small batch sizes to ensure individual focus on each student.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="montserrat text-3xl md:text-4xl font-bold text-blue-900 mb-4 relative inline-block">
+                    Contact Us
+                    <span class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-20 h-1 bg-orange-500"></span>
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Have questions about our programs? Reach out to us for more information or to schedule a counseling session.
+                </p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2">
+                    <h3 class="montserrat text-2xl font-bold text-blue-900 mb-6">Get In Touch</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 text-blue-900 w-12 h-12 rounded-full flex items-center justify-center text-xl mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Our Address</h4>
+                                <p class="text-gray-600">12/219, Athora Street, Harur,<br>Dharmapuri Dt - 636903, Tamilnadu</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 text-blue-900 w-12 h-12 rounded-full flex items-center justify-center text-xl mr-4">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Phone Number</h4>
+                                <p class="text-gray-600">+91 96777 82032</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 text-blue-900 w-12 h-12 rounded-full flex items-center justify-center text-xl mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Email Address</h4>
+                                <p class="text-gray-600">skilsinfinity@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 text-blue-900 w-12 h-12 rounded-full flex items-center justify-center text-xl mr-4">
+                                <i class="fab fa-youtube"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">YouTube Channel</h4>
+                                <p class="text-gray-600">@multitipsonline8851</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h4 class="font-bold text-gray-800 mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-blue-900 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-orange-500 transition">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="bg-blue-900 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-orange-500 transition">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="bg-blue-900 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-orange-500 transition">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://youtube.com/@multitipsonline8851" target="_blank" class="bg-blue-900 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-orange-500 transition">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-bold text-blue-900 mb-6">Send Us a Message</h3>
+                        
+                        <form class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-2">Your Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label for="course" class="block text-gray-700 font-medium mb-2">Course Interested In</label>
+                                <select id="course" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    <option value="">Select a course</option>
+                                    <option value="railway">Railway Exam Training</option>
+                                    <option value="ssc">SSC Exam Training</option>
+                                    <option value="tnpsc">TNPSC Exam Training</option>
+                                    <option value="police">Police Exam Training</option>
+                                    <option value="placement">Placement Training</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Your Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-4 rounded-lg transition transform hover:-translate-y-1">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <h3 class="montserrat text-2xl font-bold mb-6">SKILLS INFINITY</h3>
+                    <p class="mb-6 opacity-80">
+                        We stand with your dream goals. Providing quality training for Railway, SSC, TNPSC, Police, and Placement exams.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-blue-800 hover:bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-blue-800 hover:bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="bg-blue-800 hover:bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/@multitipsonline8851" target="_blank" class="bg-blue-800 hover:bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6 relative pb-2">
+                        Quick Links
+                        <span class="absolute bottom-0 left-0 w-10 h-1 bg-orange-500"></span>
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="opacity-80 hover:text-orange-300 hover:opacity-100 transition">Home</a></li>
+                        <li><a href="#services" class="opacity-80 hover:text-orange-300 hover:opacity-100 transition">Services</a></li>
+                        <li><a href="#about" class="opacity-80 hover:text-orange-300 hover:opacity-100 transition">About Us</a></li>
+                        <li><a href="#contact" class="opacity-80 hover:text-orange-300 hover:opacity-100 transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6 relative pb-2">
+                        Contact Info
+                        <span class="absolute bottom-0 left-0 w-10 h-1 bg-orange-500"></span>
+                    </h3>
+                    <ul class="space-y-3 opacity-80">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-orange-500 mt-1 mr-3"></i>
+                            <span>12/219, Athora Street, Harur, Dharmapuri Dt - 636903. Tamilnadu.</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-orange-500 mr-3"></i>
+                            <span>+91 96777 82032</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-orange-500 mr-3"></i>
+                            <span>skilsinfinity@gmail.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fab fa-youtube text-orange-500 mr-3"></i>
+                            <span>@multitipsonline8851</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-800 pt-8 text-center opacity-70 text-sm">
+                <p>&copy; 2025 Skills Infinity. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        
+        // Smooth scrolling for all links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add shadow to header on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-xl');
+            } else {
+                header.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+</body>
+</html>
